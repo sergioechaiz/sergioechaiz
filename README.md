@@ -1,12 +1,6 @@
 
 <h1 align="center">Sergio Echaiz 👋</h1>
 
-<p align="center">
-  🌐 Selecciona tu idioma | Choose your language
-</p>
-
----
-
 <!-- ========================================= -->
 <!--              VERSIÓN ESPAÑOLA             -->
 <!-- ========================================= -->
