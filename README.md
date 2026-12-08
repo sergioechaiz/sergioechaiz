@@ -12,7 +12,7 @@
 <!-- ========================================= -->
 
 <details open>
-<summary><b>🇪🇸 Español - Castellano</b></summary>
+<summary><b>🇪🇸 Español</b></summary>
 
 <h1 align="center">¡Hola, bienvenido a mi perfil de GitHub! 👋</h1>
 
