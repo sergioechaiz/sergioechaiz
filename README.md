@@ -7,8 +7,12 @@
 
 ---
 
+<!-- ========================================= -->
+<!--              VERSIÓN ESPAÑOLA             -->
+<!-- ========================================= -->
+
 <details open>
-<summary><b>🇪🇸 Español</b></summary>
+<summary><b>🇪🇸 Español - Castellano</b></summary>
 
 <h1 align="center">¡Hola, bienvenido a mi perfil de GitHub! 👋</h1>
 
@@ -35,7 +39,46 @@ Disfruto explorando nuevas tecnologías, compartiendo ideas, descubriendo nuevos
 
 👨‍💻 Siéntete libre de explorar, comentar, colaborar y compartir tus ideas. 😊
 
+## 🌐 ¡Conectemos!
+
+<div align="left">
+  <a href="https://www.linkedin.com/in/sergioechaiz">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="https://www.youtube.com/@sergioechaiz">
+    <img src="https://img.shields.io/badge/YouTube-Suscribirse-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+  </a>
+  <a href="https://www.twitter.com/sergio_echaiz">
+    <img src="https://img.shields.io/badge/X-Seguir-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+  <a href="mailto:sergio.echaiz@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+</div>
+
+## 🌍 Mi página web personal
+
+Descubre mi espacio digital, donde compartiré mis proyectos tecnológicos, conocimientos, experiencias e iniciativas personales.
+
+<a href="https://sergioechaiz.github.io/">
+  <img src="https://img.shields.io/badge/Web_personal-Visitar-00897B?style=for-the-badge&logo=github&logoColor=white" alt="Página web personal">
+</a>
+
+🔗 https://sergioechaiz.github.io/
+
+---
+
+<div align="center">
+  <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="200" alt="GIF">
+  <p><i>El conocimiento crece cuando se comparte.</i></p>
+  <p>¡Gracias por visitar mi perfil! 🚀</p>
+</div>
+
 </details>
+
+<!-- ========================================= -->
+<!--              ENGLISH VERSION              -->
+<!-- ========================================= -->
 
 <details>
 <summary><b>🇬🇧 English</b></summary>
@@ -65,11 +108,7 @@ Thank you for stopping by. I look forward to connecting with you!
 
 👨‍💻 Feel free to explore, leave feedback, collaborate, and share your ideas. 😊
 
-</details>
-
----
-
-## 🌐 ¡Conectemos! | Let's Connect!
+## 🌐 Let's Connect!
 
 <div align="left">
   <a href="https://www.linkedin.com/in/sergioechaiz">
@@ -86,24 +125,22 @@ Thank you for stopping by. I look forward to connecting with you!
   </a>
 </div>
 
-## 🌍 Mi página web | My Personal Website
+## 🌍 My Personal Website
 
-🇪🇸 Descubre mi espacio digital, donde comparto mis proyectos tecnológicos, conocimientos, experiencias e iniciativas personales.
-
-🇬🇧 Discover my digital space, where I share my technology projects, knowledge, experiences, and personal initiatives.
+Discover my digital space, where I will share my technology projects, knowledge, experiences, and personal initiatives.
 
 <a href="https://sergioechaiz.github.io/">
-  <img src="https://img.shields.io/badge/Website-Visit-00897B?style=for-the-badge&logo=github&logoColor=white" alt="Personal Website">
+  <img src="https://img.shields.io/badge/Personal_Website-Visit-00897B?style=for-the-badge&logo=github&logoColor=white" alt="Personal Website">
 </a>
+
+🔗 https://sergioechaiz.github.io/
 
 ---
 
 <div align="center">
   <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="200" alt="GIF">
-  <p>
-    <i>El conocimiento crece cuando se comparte.</i>
-  </p>
-  <p>
-    <i>Knowledge grows when it is shared.</i>
-  </p>
+  <p><i>Knowledge grows when it is shared.</i></p>
+  <p>Thanks for visiting my profile! 🚀</p>
 </div>
+
+</details>
