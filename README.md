@@ -41,4 +41,8 @@ La tecnología no es solo una herramienta para mí; es una parte fundamental de 
 </div>
 
 
-Nota: 🚧 Estoy trabajando en mi página personal para mostrar mis proyectos personales, ¡estate atento! 🛠️
+🌐 ¡Visita mi página web personal!
+
+Descubre mi espacio digital, donde compartiré mis proyectos tecnológicos, conocimientos, experiencias e iniciativas personales.
+
+🔗 https://sergioechaiz.github.io/
