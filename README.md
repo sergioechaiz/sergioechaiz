@@ -1,5 +1,7 @@
 
-<h1 align="center">Sergio Echaiz 👋</h1>
+<h1 align="center">¡Hola, bienvenido a mi perfil de GitHub! Soy Sergio Echaiz 👋</h1>
+<p align="center">
+</p>
 
 ---
 
