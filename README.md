@@ -1,10 +1,3 @@
-
-<h1 align="center">¡Hola, bienvenido a mi perfil de GitHub! Soy Sergio Echaiz 👋</h1>
-<p align="center">
-</p>
-
----
-
 <!-- ========================================= -->
 <!--              VERSIÓN ESPAÑOLA             -->
 <!-- ========================================= -->
