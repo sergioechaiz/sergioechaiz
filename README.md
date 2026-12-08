@@ -21,7 +21,7 @@ Disfruto explorando nuevas tecnologías, compartiendo ideas, descubriendo nuevos
 
 - 🔐 Ciberseguridad
 - 🚀 Automatización y Programabilidad de Redes
-- 🤖 Inteligencia Artificial (IA)
+- 🤖 Inteligencia Artificial (IA) & Big Data
 - 🏭 Internet de las Cosas (IoT)
 
 ## 🎯 ¡Vamos a crear!
@@ -90,7 +90,7 @@ Thank you for stopping by. I look forward to connecting with you!
 
 - 🔐 Cybersecurity
 - 🚀 Network Automation and Programmability
-- 🤖 Artificial Intelligence (AI)
+- 🤖 Artificial Intelligence (AI) & Big Data
 - 🏭 Internet of Things (IoT)
 
 ## 🎯 Let's Build Something!
